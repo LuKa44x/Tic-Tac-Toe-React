@@ -1,4 +1,4 @@
-2 players obj ( nome, segno, punteggio )
+2 players obj ( nome, segno, punteggio ) OK
 1 gioco (inizio gioco, gioco, e fine gioco)
 pulsante per iniziare nuova partita salvando i dati della scorsa
 variabile fine partita ( vittoria1, vittoria2 o pareggio )
