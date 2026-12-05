@@ -28,10 +28,6 @@ function App() {
     }));
   }
 
-  function checkDraw() {
-    if (game.turnCounter === 10) endGame();
-  }
-
   function endGame() {
     setGame((prev) => ({
       ...prev,
@@ -117,7 +113,6 @@ function App() {
             incrementTurn={incrementTurn}
             endGame={endGame}
             getSegno={getSegno}
-            checkDraw={checkDraw}
           ></Grid>
           <h2>{player2.current.name}</h2>
           <p>Segno: {player2.current.symbol}</p>
